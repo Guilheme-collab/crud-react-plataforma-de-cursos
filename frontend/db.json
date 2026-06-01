@@ -1,0 +1,200 @@
+{
+  "usuarios": [
+    {
+      "id": "WkLVMFTd3uM",
+      "nomeCompleto": "Eduardo Ponciano Silv",
+      "email": "guilhermeponcianosilva2102@gmail.com",
+      "senhaHash": "Gs210290",
+      "dataCadastro": "2026-05-30"
+    },
+    {
+      "nomeCompleto": "Eduardo Ponciano Silva",
+      "email": "guilhermeponcianosilva212@gmail.com",
+      "senhaHash": "Gs2894855",
+      "dataCadastro": "2026-06-01",
+      "id": "khT-NygXy1k"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "LL-hpvdEvts",
+      "nome": "Treino",
+      "descricao": "Treinar"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "1HNQ9hXChJM",
+      "titulo": "CSSKKKKKKK",
+      "descricao": "MOver",
+      "instrutorId": "WkLVMFTd3uM",
+      "categoriaId": "LL-hpvdEvts",
+      "nivel": "Avançado",
+      "dataPublicacao": "2026-06-01",
+      "aulas": 10,
+      "horas": 10
+    }
+  ],
+  "modulos": [
+    {
+      "cursoId": "1HNQ9hXChJM",
+      "titulo": "Python para Data Science",
+      "ordem": 1,
+      "id": "7tVhXfujoT8"
+    }
+  ],
+  "aulas": [
+    {
+      "moduloId": "7tVhXfujoT8",
+      "titulo": "Dificil",
+      "tipo": "Vídeo",
+      "url": "https://archive.org/details/FundamentosDeCircuitosEltricosSadiku5EdioCompleto/Fundamentos%20de%20Circuitos%20El%C3%A9tricos%20Sadiku%20-%205%20Edi%C3%A7%C3%A3o%20-%20Completo",
+      "duracao": 5,
+      "ordem": 8,
+      "id": "gzabj-MCAO4"
+    }
+  ],
+  "matriculas": [
+    {
+      "usuarioId": "khT-NygXy1k",
+      "cursoId": "1HNQ9hXChJM",
+      "dataMatricula": "2026-06-01",
+      "id": "guzCCFwHDSU"
+    },
+    {
+      "usuarioId": "khT-NygXy1k",
+      "cursoId": "1HNQ9hXChJM",
+      "dataMatricula": "2026-06-01",
+      "id": "55C-f3Wpdn4"
+    },
+    {
+      "usuarioId": "khT-NygXy1k",
+      "cursoId": "1HNQ9hXChJM",
+      "dataMatricula": "2026-06-01",
+      "id": "PPWyhxuClVM"
+    },
+    {
+      "usuarioId": "khT-NygXy1k",
+      "cursoId": "1HNQ9hXChJM",
+      "dataMatricula": "2026-06-01",
+      "id": "ysxS8YLvr7I"
+    },
+    {
+      "usuarioId": "khT-NygXy1k",
+      "cursoId": "1HNQ9hXChJM",
+      "dataMatricula": "2026-06-01",
+      "id": "FhuOQusPtWA"
+    },
+    {
+      "usuarioId": "khT-NygXy1k",
+      "cursoId": "1HNQ9hXChJM",
+      "dataMatricula": "2026-06-01",
+      "id": "9__ge0Kg1XQ"
+    },
+    {
+      "usuarioId": "khT-NygXy1k",
+      "cursoId": "1HNQ9hXChJM",
+      "dataMatricula": "2026-06-01",
+      "id": "S-GvtYW5UAQ"
+    }
+  ],
+  "progresso_aulas": [
+    {
+      "id": "PmmPy917LA8",
+      "usuarioId": "WkLVMFTd3uM",
+      "aulaId": "gzabj-MCAO4",
+      "status": "Em Andamento",
+      "dataConclusao": "2026-06-01"
+    }
+  ],
+  "avaliacoes": [
+    {
+      "id": "rJkdQD1tnWE",
+      "usuarioId": "WkLVMFTd3uM",
+      "cursoId": "1HNQ9hXChJM",
+      "nota": 3,
+      "comentario": "cgico",
+      "dataAvaliacao": "2026-06-01"
+    }
+  ],
+  "trilhas": [
+    {
+      "id": "6zpHMbECBs0",
+      "titulo": "CSS8888",
+      "descricao": "matar",
+      "categoriaId": "LL-hpvdEvts",
+      "cursoId": "1HNQ9hXChJM"
+    }
+  ],
+  "trilhas_cursos": [
+    {
+      "id": "cZYCOCBnFIA",
+      "trilhaId": "6zpHMbECBs0",
+      "cursoId": "1HNQ9hXChJM",
+      "ordem": 1
+    }
+  ],
+  "certificados": [
+    {
+      "id": "vYcxo-dfXl4",
+      "usuarioId": "WkLVMFTd3uM",
+      "cursoId": "1HNQ9hXChJM",
+      "trilhaId": "6zpHMbECBs0",
+      "codigo": "CERT-C57DA95B",
+      "dataEmissao": "2026-06-01"
+    }
+  ],
+  "planos": [
+    {
+      "id": "MXYKbCaMkOI",
+      "nome": "Guilherme Ponciano Silva",
+      "descricao": "Pandas, NumPy e análise de dados com Python",
+      "preco": 50,
+      "duracaoMeses": 6
+    }
+  ],
+  "assinaturas": [
+    {
+      "id": "4rf1pZzHZtA",
+      "usuarioId": "WkLVMFTd3uM",
+      "planoId": "MXYKbCaMkOI",
+      "dataInicio": "2026-06-01",
+      "dataFim": "2026-06-02"
+    }
+  ],
+  "pagamentos": [
+    {
+      "assinaturaId": "4rf1pZzHZtA",
+      "valorPago": 50,
+      "metodo": "Cartão de Crédito",
+      "id": "xKiqKkwEb0U",
+      "dataPagamento": "2026-06-01",
+      "transacaoId": "TX-715797EB"
+    },
+    {
+      "assinaturaId": "4rf1pZzHZtA",
+      "valorPago": 50,
+      "dataPagamento": "2026-06-01",
+      "metodo": "Boleto",
+      "transacaoId": "TX-D50E4293",
+      "id": "FsLbzLr87V0"
+    },
+    {
+      "assinaturaId": "4rf1pZzHZtA",
+      "valorPago": 50,
+      "dataPagamento": "2026-06-01",
+      "metodo": "Cartão de Crédito",
+      "transacaoId": "TX-97E2B5E0",
+      "id": "5D8f4NODcik"
+    },
+    {
+      "assinaturaId": "4rf1pZzHZtA",
+      "valorPago": 50,
+      "dataPagamento": "2026-06-01",
+      "metodo": "Cartão de Crédito",
+      "transacaoId": "TX-5F3AFBF2",
+      "id": "R0VZ5ii4G9k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
